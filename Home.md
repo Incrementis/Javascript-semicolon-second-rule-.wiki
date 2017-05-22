@@ -90,6 +90,8 @@ For deeper insight, please execute the projects "**index.html**"!
 
 ## Content
 The user interaction part should looks like the content as seen below by starting "**index.html**" in a web browser.
+
+
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-semicolon-second-rule-/blob/master/wiki_images/Figure1.jpg)
 
 
