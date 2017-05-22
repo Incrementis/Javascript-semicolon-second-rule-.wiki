@@ -85,7 +85,7 @@ for(var i = 0; i < 4; ++i)
         </tr>
 </table>
 
-For deeper insight, please execute the projects "**index.html**"!
+For deeper insight, please execute the projects "**index.html**" and analyse "**rule.js**"!
 
 
 ## Content
