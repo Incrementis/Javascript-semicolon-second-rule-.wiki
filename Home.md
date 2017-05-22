@@ -95,4 +95,4 @@ The user interaction part should looks like the content as seen below by startin
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-semicolon-second-rule-/blob/master/wiki_images/Figure1.jpg)
 
 
-To use the project just download the files and execute "index.html". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
+To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
