@@ -29,25 +29,64 @@ A newline directly after some specific keywords could cause unwanted results. Th
 
 <table>
          <tr>
-                <th></th>
-                <th></th>
-                <th></th>
-                <th></th>
+                <th>Keyword</th>
+                <th>Example</th>
+                <th>Description</th>
         </tr>
         <tr>
-                <td></td>
-                <td style>"<b></b>"</td>
-                <td></td>
-                <td><pre lang = "javascript"><pre></td>
+                <td>"<b>return</b>"</td>
+                <td><pre lang = "javascript">
+return
+a;
+                    </pre>  
+                <td>No parse error, but does not return the value of a!</td>
         </tr>
         <tr>
-                <td></td>
-                <td style>"<b></b>"</td>
-                <td></td>
-                <td><pre lang = "javascript"><pre></td>
+                <td>"<b>throw</b>"</td>
+                <td><pre lang = "javascript">
+throw
+"ERROR!";
+                    </pre> 
+                <td>Parse Error</td>
+        </tr>
+        <tr>
+                <td>"<b>break</b>"</td>
+                <td><pre lang = "javascript">
+Label_one:
+for(var i = 0; i < 4; ++i)
+{
+        Label_two:
+        for(var j = 0; j < 2; ++j)
+        {
+           //ATTENTION
+           break
+           Label_one;
+        }
+}
+                    </pre> 
+                <td>No parse Error, but does not break Label_one!</td>
+        </tr>
+        <tr>
+                <td>"<b>continue</b>"</td>
+ <td><pre lang = "javascript">
+Label_one:
+for(var i = 0; i < 4; ++i)
+{
+        Label_two:
+        for(var j = 0; j < 2; ++j)
+        {
+           //ATTENTION
+           break
+           Label_one;
+        }
+}
+                    </pre> 
+                <td>No parse Error, but does not continue Label_one!</td>
         </tr>
 </table>
 
+For deeper insight, please execute the projects "**index.html**"!
 
 
+## Content
 STILL IN WORK!
