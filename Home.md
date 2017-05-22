@@ -64,7 +64,7 @@ for(var i = 0; i < 4; ++i)
         }
 }
                     </pre> 
-                <td>No parse Error, but does not break Label_one!</td>
+                <td>No parse Error, but does not break <a href = "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label">Label_one!</a></td>
         </tr>
         <tr>
                 <td>"<b>continue</b>"</td>
@@ -89,4 +89,8 @@ For deeper insight, please execute the projects "**index.html**"!
 
 
 ## Content
-STILL IN WORK!
+The user interaction part should looks like the content as seen below by starting "**index.html**" in a web browser.
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-semicolon-second-rule-/blob/master/wiki_images/Figure1.jpg)
+
+
+To use the project just download the files and execute "index.html". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
