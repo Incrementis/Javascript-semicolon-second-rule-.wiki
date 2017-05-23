@@ -3,8 +3,7 @@
 This project contains the second rule of semicolons in Javascript. The other ones are found here:
 
 * [First rule](https://github.com/Incrementis/Javascript-semicolon-first-rule-)
-* Third rule(STILL IN WORK!)
-
+* [Third rule](https://github.com/Incrementis/Javascript-semicolon-third-rule-)
 Javascript inserts internally semicolons, according to second rule:
 
 1. When a following character cannot be parsed (e.g. setting the parenthesis of a function into newline) 
