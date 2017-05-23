@@ -7,7 +7,7 @@ This project contains the second rule of semicolons in Javascript. The other one
 
 Javascript inserts internally semicolons, according to second rule:
 
-1. When a following character cannot be parsed (e.g. setting the parenthesis of a function into newline) 
+1. When a following character cannot be parsed 
 
 ## Chracters
 Nevertheless there are five characters which can be troublesome and should be used mindful. These are
