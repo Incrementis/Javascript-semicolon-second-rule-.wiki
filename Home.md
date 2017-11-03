@@ -1,5 +1,9 @@
 # Welcome to the Javascript-semicolon-second-rule- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 This project contains the second rule of semicolons in Javascript. The other ones are found here:
 
 * [First rule](https://github.com/Incrementis/Javascript-semicolon-first-rule-)
